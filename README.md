@@ -75,3 +75,17 @@ python -m pip install pyarrow
 python src/generate_optimal_winning_strategy.py
 Rscript src/generate_thresholds.R
 ```
+
+## Team Contributions
+
+All team members contributed to group discussions, report writing and presentation preparation. The contributions listed below primarily highlight individual responsibilities in the development and documentation of the project and are not intended as a comprehensive measure of each member's overall contribution.
+
+- **[Boyuan](https://github.com/alvis-zheng)** — Developed and optimised the final dynamic programming solver; designed and implemented the Fixed-K strategy and its worst-case evaluation; generated optimal strategy and stopping-threshold tables; developed simulation tools; conducted statistical analysis and visualisation; organised and maintained the project repository.
+  
+- **[Charlotte](https://github.com/charlottechanwenske)** — Implemented the visualisation of Fixed-K worst-case win rates; contributed to the interpretation and communication of research findings through the written report and presentation.
+
+- **[Judy](https://github.com/JudyMBennett)** — Made substantial contributions to the writing and development of the project report, with a focus on communicating the mathematical and statistical findings; contributed to the preparation of presentation slides.
+  
+- **[Stephen](https://github.com/StephenH-1)** — Developed the initial dynamic programming solver, laying the foundation for subsequent algorithmic optimisation; contributed to the simulation framework; implemented visualisations of dice score distributions, comparative win rates across four strategies and Playable strategy performance.
+
+- **Yuxuan** — Contributed to the visualisation of dice and reroll advantages and the development of presentation slides.
